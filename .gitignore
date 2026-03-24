@@ -1,0 +1,17 @@
+# OS generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Windows image resize cache
+wmphoto.icm
+
+# Standard web development ignores
+node_modules/
+.env
+*.log
+dist/
+build/
+.vscode/
+.idea/
+.DS_Store

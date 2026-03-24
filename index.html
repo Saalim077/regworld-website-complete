@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RegWorld Infocore - Driving Innovation Advancing Life</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Work+Sans:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="logo-section">
+                <img src="images/logo.png" alt="RegWorld Infocore Logo" class="logo" id="logo">
+                <div class="logo-text">
+                    <span class="logo-title"><span class="text-regworld">RegWorld</span> <span
+                            class="text-infocore">Infocore</span></span>
+                    <span class="logo-tagline">Driving Innovation Advancing Life</span>
+                </div>
+            </div>
+            <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="leadership.html">Leadership</a></li>
+                <li class="dropdown">
+                    <a href="#" class="dropdown-toggle">Services <span class="arrow">▾</span></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="regulatory.html">Regulatory Compliance</a></li>
+                        <li><a href="market-research.html">Market Research</a></li>
+                        <li><a href="database.html">MoleInsights Database</a></li>
+                        <li><a href="manufacturing.html">Third Party Manufacturing</a></li>
+                    </ul>
+                </li>
+                <li><a href="careers.html">Careers</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-background"></div>
+        <div class="container hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <span class="title-line">Empowering the</span>
+                    <span class="title-line highlight">Life Sciences</span>
+                    <span class="title-line">Industry</span>
+                </h1>
+                <p class="hero-description">Intelligent, actionable insights and innovative solutions for
+                    Pharmaceutical, Nutraceutical, Herbal, Cosmetics & Life Sciences Industries</p>
+                <div class="hero-cta">
+                    <a href="contact.html" class="btn btn-primary">Get Started</a>
+                    <a href="about.html" class="btn btn-secondary">Learn More</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <img src="images/hero-illustration.svg" alt="DNA and Molecular Structure" class="hero-image">
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll to explore</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Services Overview -->
+    <section class="services-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Core Services</h2>
+                <p class="section-subtitle">Comprehensive solutions for your business growth</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card" data-service="regulatory">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="12" y="8" width="40" height="48" rx="2" stroke="currentColor" stroke-width="2" />
+                            <path d="M20 16h24M20 24h24M20 32h16M20 40h20" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" />
+                            <circle cx="48" cy="48" r="12" fill="currentColor" opacity="0.2" />
+                            <path d="M44 48l3 3 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Regulatory Compliance</h3>
+                    <p class="service-description">Comprehensive support for Dossier preparation, DMF Compilation,
+                        Technology Transfer, and global regulatory compliance.</p>
+                    <a href="regulatory.html" class="service-link">Explore Service →</a>
+                </div>
+
+                <div class="service-card" data-service="research">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="26" cy="26" r="14" stroke="currentColor" stroke-width="2" />
+                            <path d="M36 36l12 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                            <path d="M26 18v16M18 26h16" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" />
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Market Research</h3>
+                    <p class="service-description">In-depth analysis of global trends, competitor benchmarks, patent
+                        positioning, and consumer insights.</p>
+                    <a href="market-research.html" class="service-link">Explore Service →</a>
+                </div>
+
+                <div class="service-card" data-service="database">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <ellipse cx="32" cy="16" rx="20" ry="8" stroke="currentColor" stroke-width="2" />
+                            <path d="M12 16v32c0 4.4 9 8 20 8s20-3.6 20-8V16" stroke="currentColor" stroke-width="2" />
+                            <ellipse cx="32" cy="32" rx="20" ry="8" stroke="currentColor" stroke-width="2" />
+                        </svg>
+                    </div>
+                    <h3 class="service-title">MoleInsights Database</h3>
+                    <p class="service-description">Advanced solutions for trending molecules, HS codes, buyer/supplier
+                        information, and regulatory product lists.</p>
+                    <a href="database.html" class="service-link">Explore Service →</a>
+                </div>
+
+                <div class="service-card" data-service="manufacturing">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="8" y="32" width="48" height="24" rx="2" stroke="currentColor" stroke-width="2" />
+                            <path d="M16 32V16a4 4 0 014-4h24a4 4 0 014 4v16" stroke="currentColor" stroke-width="2" />
+                            <circle cx="24" cy="44" r="4" stroke="currentColor" stroke-width="2" />
+                            <circle cx="40" cy="44" r="4" stroke="currentColor" stroke-width="2" />
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Third Party Manufacturing</h3>
+                    <p class="service-description">End-to-end manufacturing solutions for pharmaceuticals, APIs,
+                        nutraceuticals, cosmetics, and specialty chemicals.</p>
+                    <a href="manufacturing.html" class="service-link">Explore Service →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="why-choose-section">
+        <div class="container">
+            <div class="why-choose-content">
+                <div class="why-choose-text">
+                    <h2 class="section-title">Why Choose <span class="text-regworld">RegWorld</span> <span
+                            class="text-infocore">Infocore</span>?</h2>
+                    <div class="features-list">
+                        <div class="feature-item">
+                            <div class="feature-number">01</div>
+                            <div class="feature-content">
+                                <h4>Expert Team</h4>
+                                <p>Our professionals bring specialized knowledge to every project, ensuring top-notch
+                                    service delivery.</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-number">02</div>
+                            <div class="feature-content">
+                                <h4>Wide Expertise</h4>
+                                <p>From market intelligence to compliance, we offer a holistic suite of services for
+                                    diverse needs.</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-number">03</div>
+                            <div class="feature-content">
+                                <h4>Client-Centric Solutions</h4>
+                                <p>Understanding unique requirements and delivering customized, result-oriented
+                                    solutions.</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-number">04</div>
+                            <div class="feature-content">
+                                <h4>Innovative Databases</h4>
+                                <p>Cutting-edge insights through curated datasets provide clients with a competitive
+                                    edge.</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-number">05</div>
+                            <div class="feature-content">
+                                <h4>Global Presence</h4>
+                                <p>Services extending across Asia, Europe, Africa, Americas, Middle East, and Oceania.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="why-choose-visual">
+                    <div class="stat-cards">
+                        <div class="stat-card">
+                            <div class="stat-number">20000+</div>
+                            <div class="stat-label">Projects</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">100+</div>
+                            <div class="stat-label">Countries Served</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">100%</div>
+                            <div class="stat-label">Client Satisfaction</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section">
+        <div class="container">
+            <div class="section-header center">
+                <h2 class="section-title">What Our Clients Say</h2>
+                <p class="section-subtitle">Trusted by leaders in the life sciences industry</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="quote-icon">"</div>
+                    <p class="testimonial-text">RegWorld Infocore has been instrumental in our global expansion. Their
+                        expertise in dossier preparation is unmatched and their attention to detail is exceptional.</p>
+                    <div class="testimonial-author">
+                        <h4>Vancha sahu</h4>
+                        <span>Regulatory Affairs Head</span>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="quote-icon">"</div>
+                    <p class="testimonial-text">The MoleInsights database provided us with critical market intelligence
+                        that shaped our R&D strategy. It's an indispensable tool for staying ahead of global trends.</p>
+                    <div class="testimonial-author">
+                        <h4>Shaista khan</h4>
+                        <span>Plant Head</span>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="quote-icon">"</div>
+                    <p class="testimonial-text">Their third-party manufacturing solutions are seamless and reliable. A
+                        true partner in innovation that understands the complexities of pharmaceutical production.</p>
+                    <div class="testimonial-author">
+                        <h4>Dr. Raj</h4>
+                        <span>Director Anwita Drugs</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Global Presence -->
+    <section class="global-presence-section">
+        <div class="container">
+            <div class="section-header center">
+                <h2 class="section-title">Our Global Presence</h2>
+                <p class="section-subtitle">Serving clients across continents with excellence</p>
+            </div>
+            <div style="text-align: center; margin: 2rem 0;">
+                <img src="images/global-network.svg" alt="Global Network"
+                    style="max-width: 600px; width: 100%; height: auto;">
+            </div>
+            <div class="regions-grid">
+                <div class="region-card">
+                    <span class="region-flag">🌏</span>
+                    <h4>Asia & ASEAN</h4>
+                    <p>India, China, Singapore, Thailand, Malaysia, Indonesia, Philippines</p>
+                </div>
+                <div class="region-card">
+                    <span class="region-flag">🌍</span>
+                    <h4>Africa</h4>
+                    <p>Nigeria, Kenya, South Africa, Egypt, Ghana, Tanzania</p>
+                </div>
+                <div class="region-card">
+                    <span class="region-flag">🌎</span>
+                    <h4>Americas</h4>
+                    <p>USA, Canada, Brazil, Mexico, Argentina, Colombia</p>
+                </div>
+                <div class="region-card">
+                    <span class="region-flag">🌍</span>
+                    <h4>Europe</h4>
+                    <p>UK, Germany, France, Italy, Spain, Netherlands</p>
+                </div>
+                <div class="region-card">
+                    <span class="region-flag">🌏</span>
+                    <h4>Middle East</h4>
+                    <p>UAE, Saudi Arabia, Qatar, Kuwait, Iraq, Jordan</p>
+                </div>
+                <div class="region-card">
+                    <span class="region-flag">🌏</span>
+                    <h4>Oceania</h4>
+                    <p>Australia, New Zealand, Fiji</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section cta-section-bg">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Transform Your Business?</h2>
+                <p>Partner with RegWorld Infocore for innovative solutions and expert guidance</p>
+                <a href="contact.html" class="btn btn-light">Contact Us Today</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <div class="footer-logo-section">
+                        <img src="images/logo.png" alt="RegWorld Infocore" class="footer-logo">
+                        <h3><span class="text-regworld">RegWorld</span> <span class="text-infocore">Infocore</span></h3>
+                        <p class="footer-tagline">Driving Innovation Advancing Life</p>
+                    </div>
+                    <p class="footer-description">Empowering the life sciences industry with intelligent insights and
+                        innovative solutions.</p>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="leadership.html">Leadership</a></li>
+                        <li><a href="careers.html">Careers</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="regulatory.html">Regulatory Compliance</a></li>
+                        <li><a href="market-research.html">Market Research</a></li>
+                        <li><a href="database.html">MoleInsights Database</a></li>
+                        <li><a href="manufacturing.html">Third Party Manufacturing</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Contact Us</h4>
+                    <div class="contact-info">
+                        <p><strong>Branch Office:</strong><br>UTC, Block D, Office D-701A<br>Noida Sector 132, 201305
+                        </p>
+                        <p><strong>Email:</strong><br><a href="mailto:info@regworldinfocore.com">info@regworldinfocore.com</a>
+                        </p>
+                        <p><strong>Phone:</strong><br>+91-7983281920<br>+91-8810686491</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Map in Footer -->
+<!-- Branch Office Location Section -->
+<div class="footer-map-section">
+
+    <h2 class="map-title">Branch Office Location</h2>
+
+    <div class="map-container-footer">
+
+        <!-- Google Map -->
+                    <div class="footer-map-section">
+                <div class="map-container-footer">
+                    <h3>Branch Office Location</h3>
+                    <iframe src="https://www.google.com/maps?q=UTC%20Urbtech%20Sector%20132%20Greater%20Noida&z=15&output=embed" width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    <a href="https://www.google.com/maps/dir//?api=1&destination=28.587419,77.396441" target="_blank" class="get-directions-btn">Get Directions</a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 <span class="text-regworld">RegWorld</span> <span class="text-infocore">Infocore</span>
+                    Pvt. Ltd. All rights reserved.</p>
+                <div class="footer-social">
+                    <a href="#" aria-label="LinkedIn">LinkedIn</a>
+                    <a href="#" aria-label="Twitter">Twitter</a>
+                    <a href="#" aria-label="Facebook">Facebook</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
